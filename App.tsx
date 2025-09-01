@@ -4,7 +4,7 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>8=======================================D</Text>
+      <Text>OI ALANA</Text>
       <StatusBar style="auto" />
     </View>
   );
